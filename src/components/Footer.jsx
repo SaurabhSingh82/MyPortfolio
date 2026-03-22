@@ -4,7 +4,7 @@ import { Github, Heart, Linkedin, Twitter } from 'lucide-react';
 export function Footer() {
   const currentYear = new Date().getFullYear();
   const [hasProfileImageError, setHasProfileImageError] = useState(false);
-  const profileImagePath = '/profile/saurabh-photo.jpg';
+  const profileImagePath = '/projects/saurabh.png';
 
   return (
     <footer className="relative z-20 px-6 py-10">
