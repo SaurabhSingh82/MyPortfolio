@@ -27,7 +27,7 @@ const projectsData = [
       'Developed a full-stack web application showcasing the Pagani Zonda R, featuring cinematic scroll animations, a real-time 3D configurator, and a modern Awwwards-style UI. Built with React, Three.js, and Node.js, with MongoDB integration and email functionality.',
     image: '/projects/cars.png',
     tags: ['React','Whisk','Node.js','Tailwind','framer-motion','Typescript'],
-    liveUrl: '#',
+    liveUrl: 'https://pagani-practice-ai.vercel.app/',
     sourceUrl: 'https://github.com/SaurabhSingh82/pagani-practice-AI',
   },
     {
